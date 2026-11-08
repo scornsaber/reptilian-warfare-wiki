@@ -1,4 +1,49 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="author" content="scornsaber"><meta name="description" content="Install the mod, learn the controls, and choose a path."><meta name="theme-color" content="#101b22"><title>Your first steps · Reptilian Warfare Wiki</title><link rel="icon" href="assets/blue_reptilian_eye.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/wiki.js" defer></script></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">RW</span><span>REPTILIAN WARFARE<small>THE PLAYER WIKI</small></span></a><span class="version">3.7.1</span><a class="github" href="https://github.com/scornsaber/reptilian-warfare-wiki">GitHub ↗</a></header>
-<div class="layout"><aside class="sidebar"><div class="nav-label">FIELD GUIDE</div><nav aria-label="Wiki pages"><a href="index.html">Overview</a><a href="field-guide.html">Field guide</a><a href="getting-started.html" aria-current="page">Getting started</a><a href="playable.html">Playable</a><a href="controls.html">Controls</a><a href="world.html">World & settlements</a><a href="eyes.html">Eyes & effects</a><a href="equipment.html">Equipment & creatures</a><a href="faq.html">Common questions</a><a href="changelog.html">What changed</a></nav><div class="sidebar-foot">By <a href="https://github.com/scornsaber">scornsaber</a><br>1.21.5 release · 26.3 port</div></aside><main id="main" class=""><div class="eyebrow">REPTILIAN WARFARE / PLAYER GUIDE</div><h1>Your first steps</h1><p class="intro">Install the mod, learn the controls, and choose a path.</p><h2>Pick the matching build</h2><p>The original 3.7.1 release is for Minecraft 1.21.5. The separate <strong>3.7.1+mc26.3</strong> port is for Minecraft 26.3. Do not mix their mod, loader or GeckoLib files.</p><div class="table-wrap"><table><thead><tr><th>26.3 port component</th><th>Tested version</th></tr></thead><tbody><tr><td>Minecraft</td><td>26.3</td></tr><tr><td>NeoForge</td><td>26.3.0.58-beta</td></tr><tr><td>GeckoLib for NeoForge 26.3</td><td>5.5.7</td></tr><tr><td>Java</td><td>25</td></tr><tr><td>Reptilian Warfare</td><td>3.7.1+mc26.3</td></tr></tbody></table></div><p>The port is on a separate development branch and uses a beta NeoForge build. Create a separate 26.3 profile, install the matching dependencies, and use the same versions on the server and every client. Keep a backup before upgrading a world. Do not open the upgraded copy again in 1.21.5.</p><h2>Original 1.21.5 release</h2><div class="table-wrap"><table><thead><tr><th scope="col">Component</th><th scope="col">Release build</th></tr></thead><tbody><tr><td>Minecraft</td><td>1.21.5</td></tr><tr><td>NeoForge</td><td>21.5.98</td></tr><tr><td>GeckoLib for NeoForge</td><td>5.0-alpha2 for Minecraft 1.21.5</td></tr><tr><td>Java</td><td>21</td></tr><tr><td>Reptilian Warfare</td><td>3.7.1</td></tr></tbody></table></div><ol><li>Create a Minecraft 1.21.5 NeoForge profile.</li><li>Put the 3.7.1 mod JAR and matching GeckoLib JAR in its mods folder. Remove the older Reptilian Warfare JAR.</li><li>Use the matching build on both the server and every client.</li></ol><p>This site contains guides. The mod download is supplied separately.</p><h2>Choose your side</h2><p>To become a kaiju, find its settlement and use the altar with an empty hand. You begin at stage 1 with a half form. Choosing a species makes other species' altars refuse you.</p><p>To become a hunter, bring an eye from any species to a Hunter King and accept the eye-for-chestplate trade. Hunters cannot use altars to unlock forms, but a third active eye offers a separate route to becoming a beast. Read <a href="eyes.html">Betrayal</a> before trying it.</p><p>Normal human visitors can approach domain residents peacefully. Attacking them starts a fight; hunters and rival kaiju are enemies. Terrain hazards still matter.</p><h2>Useful first checks</h2><p>Press <kbd>H</kbd> for progression and appearance. Press <kbd>V</kbd> for half form. From stage 2, hold <kbd>G</kbd> for five seconds to change full form. Transform before entering a fortified human village.</p><h2>Updating an older world</h2><p>Back up your save first. Existing form unlocks are preserved. Older growth stages round up to the next matching strength milestone in the six-stage system, so earned power is not rounded away. Explore new chunks for new settlements; existing buildings are not regenerated.</p><footer><span>Reptilian Warfare 3.7.1 · by <a href="https://github.com/scornsaber">scornsaber</a></span><span>Values shown use default settings.</span></footer></main></div></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="scornsaber"><meta name="description" content="Install the matching mod files, then choose how you want to play.">
+<meta name="theme-color" content="#14252e"><title>Getting started · Reptilian Warfare</title>
+<link rel="icon" href="assets/blue_reptilian_eye.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/wiki.js" defer></script>
+<link rel="canonical" href="https://scornsaber.github.io/reptilian-warfare-wiki/getting-started.html"></head><body>
+<a class="skip" href="#main">Skip to guide</a>
+
+<header class="topbar"><a class="brand" href="index.html">Reptilian Warfare<span>Player wiki · by scornsaber</span></a><span class="version">4.0.0</span><button id="menu-toggle" aria-controls="sidebar" aria-expanded="false" hidden>Menu</button></header>
+
+<div class="layout">
+<aside id="sidebar"><label for="wiki-search">Find a guide</label><input id="wiki-search" type="search" placeholder="Species, eyes, travel…" autocomplete="off">
+<div id="search-results" hidden></div>
+<p id="search-status" class="sr-only" aria-live="polite"></p>
+<nav aria-label="Wiki sections"><a href="index.html">Overview</a>
+<details>
+<summary>Kaiju</summary><a href="kaiju.html">All species</a><a href="kaiju-start.html">Getting started</a><a href="growth.html">Growth stages</a><a href="combat.html">Combat</a><a href="movement.html">Movement and flight</a><a href="energy.html">Energy and radiation</a><a href="settlements.html">Settlements</a>
+<details class="species-nav">
+<summary>Species</summary><a href="ocean.html">Ocean Beast</a><a href="gila.html">Gila</a><a href="mountain.html">Mountain Serpent</a><a href="frostback.html">Frostback</a><a href="solar.html">Solar Worm</a><a href="mossback.html">Mossback</a><a href="stormwing.html">Stormwing</a><a href="void-titan.html">Void Titan</a><a href="prismhide.html">Prismhide</a><a href="mirecrest.html">Mirecrest</a><a href="riftback.html">Riftback</a><a href="dreadfrill.html">Dreadfrill</a><a href="magmabreaker.html">Magmabreaker</a><a href="ashen-tyrant.html">Ashen Tyrant</a><a href="gravemaw.html">Gravemaw</a></details></details>
+<details>
+<summary>Hunters</summary><a href="hunters.html">Overview</a><a href="hunter-ranks.html">Joining and ranks</a><a href="hunter-armor.html">Armor and movement</a><a href="equipment.html">Equipment</a><a href="eyes.html">Eyes and powers</a><a href="hunter-villages.html">Villages and defenders</a><a href="capture.html">Capturing settlements</a><a href="renegades.html">Renegades</a></details>
+<details>
+<summary>Primordial Spires</summary><a href="dimension.html">Overview</a><a href="travel.html">Travel</a><a href="surface.html">The surface</a><a href="underground.html">The underground</a><a href="castles.html">Castles and banners</a><a href="dimension-radiation.html">Radiation deposits</a></details>
+<details open>
+<summary>Reference</summary><a href="getting-started.html" aria-current="page">Installation and first steps</a><a href="controls.html">Controls</a><a href="configuration.html">Server settings</a><a href="faq.html">Common questions</a><a href="changelog.html">What changed in 4.0.0</a></details></nav>
+<div class="sidebar-foot">Minecraft 26.3 · NeoForge<br><a href="https://github.com/scornsaber/reptilian-warfare-wiki">Wiki on GitHub</a></div></aside>
+
+<main id="main">
+<div class="page-category">Reference</div>
+<h1>Getting started</h1>
+<p class="intro">Install the matching mod files, then choose how you want to play.</p>
+<nav class="contents" aria-label="On this page"><span>On this page</span><a href="#installation">Installation</a><a href="#choose-a-faction">Choose a faction</a><a href="#your-first-goals">Your first goals</a></nav>
+<article>
+<h2 id="installation">Installation</h2>
+<ol>
+<li>Use Minecraft 26.3 with NeoForge. The 4.0.0 build targets NeoForge 26.3.0.58-beta and Java 25.</li>
+<li>Install GeckoLib 5.5.7 for NeoForge and Minecraft 26.3.</li>
+<li>Put the Reptilian Warfare 4.0.0 JAR and matching GeckoLib JAR in your mods folder.</li>
+<li>For multiplayer, use matching mod versions on the server and clients.</li></ol>
+<p>Use the files listed for your Minecraft version on the mod download page. The older 1.21.5 builds belong to earlier releases.</p>
+<h2 id="choose-a-faction">Choose a faction</h2>
+<ul>
+<li><a href="kaiju-start.html">Kaiju</a> begin at their species' altar. You start with a half form and earn the full body.</li>
+<li><a href="hunter-ranks.html">Hunters</a> begin by bringing an eye to a hunter king and accepting the offer.</li>
+<li>You can explore as a human before choosing. Join a faction before entering the Primordial Spires.</li></ul>
+<h2 id="your-first-goals">Your first goals</h2>
+<p>Press H to check progression. Learn your attack keys and locate a recharge source if you choose kaiju. Hunters should return to the king after completing their current trial.</p>
+<p><a href="controls.html">Default controls</a> · <a href="faq.html">Common questions</a></p></article>
+<footer>Reptilian Warfare 4.0.0 · <a href="https://github.com/scornsaber">scornsaber</a><br>Default settings · Updated November 2026</footer></main></div></body></html>

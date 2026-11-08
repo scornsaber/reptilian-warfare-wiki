@@ -1,9 +1,11 @@
 # Reptilian Warfare player wiki
 
-Player guides for 3.7.1 and its Minecraft 26.3 port, by scornsaber.
+Player guides for Reptilian Warfare 4.0.0 on Minecraft 26.3, by scornsaber.
 
-The Field guide page brings progression, species, hunters, eyes and settlement capture into one printable reference. Installation instructions distinguish the original 1.21.5 release from the 26.3 development port.
+The site is organized into Kaiju, Hunters, and Primordial Spires, with controls and settings under Reference. Each of the fifteen species has a guide. Pages use default gameplay settings.
 
-Site: https://scornsaber.github.io/reptilian-warfare-wiki/
+https://scornsaber.github.io/reptilian-warfare-wiki/
 
-This repository contains only wiki pages, website files and selected item artwork. It does not contain the mod source code or mod JAR.
+This repository contains player documentation, website HTML/CSS/JavaScript, and selected artwork. Mod source, compiled classes, and mod JARs belong in the private development repository.
+
+The site is static and is published through GitHub Pages. Edit the HTML guides and keep assets/search-index.json in sync when changing text. Existing combined-page URLs redirect to their replacements.

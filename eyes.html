@@ -1,4 +1,71 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="author" content="scornsaber"><meta name="description" content="Choose two borrowed powers—or risk becoming the beast yourself."><meta name="theme-color" content="#101b22"><title>Borrowed eyes &amp; effects · Reptilian Warfare Wiki</title><link rel="icon" href="assets/blue_reptilian_eye.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/wiki.js" defer></script></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">RW</span><span>REPTILIAN WARFARE<small>THE PLAYER WIKI</small></span></a><span class="version">3.7.1</span><a class="github" href="https://github.com/scornsaber/reptilian-warfare-wiki">GitHub ↗</a></header>
-<div class="layout"><aside class="sidebar"><div class="nav-label">FIELD GUIDE</div><nav aria-label="Wiki pages"><a href="index.html">Overview</a><a href="field-guide.html">Field guide</a><a href="getting-started.html">Getting started</a><a href="playable.html">Playable</a><a href="controls.html">Controls</a><a href="world.html">World & settlements</a><a href="eyes.html" aria-current="page">Eyes & effects</a><a href="equipment.html">Equipment & creatures</a><a href="faq.html">Common questions</a><a href="changelog.html">What changed</a></nav><div class="sidebar-foot">By <a href="https://github.com/scornsaber">scornsaber</a><br>1.21.5 release · 26.3 port</div></aside><main id="main" class=""><div class="eyebrow">REPTILIAN WARFARE / PLAYER GUIDE</div><h1>Borrowed eyes & effects</h1><p class="intro">Choose two borrowed powers—or risk becoming the beast yourself.</p><div class="table-wrap"><table><thead><tr><th scope="col">Eye</th><th scope="col">Hunter benefit</th></tr></thead><tbody><tr><td>Ocean</td><td>Radiation immunity, 65% Ocean beam resistance, and radiation on successful melee and ranged attacks.</td></tr><tr><td>Gila</td><td>Fire, lava, kindling and Gila Burn immunity. Successful melee and ranged attacks cause stronger Gila Burn. No venom immunity.</td></tr><tr><td>Mountain</td><td>Hold Jump to ascend and release to glide. Flight costs no hunger. Gives wings and horns, not lasers.</td></tr><tr><td>Frostback</td><td>Protection from freezing and Chilled. Successful melee and ranged attacks chill enemies. Gives plates, not frost breath.</td></tr><tr><td>Solar</td><td>Attacks mark enemies with Sunscorched. A following hit can consume the mark for a small bonus, at most once every two seconds. Gives crown horns and neck fins, not Sun Bolt.</td></tr></tbody></table></div><h2>First and second eyes</h2><p>As a hunter, use an eye to consume it and activate its species power. The first two must be different species. Active powers—not spare inventory eyes—determine how garrisons react. Item tooltips describe each gift, and activation displays a species message.</p><div class="table-wrap"><table><thead><tr><th scope="col">Active eyes</th><th scope="col">Garrison response</th><th scope="col">Levy strength</th></tr></thead><tbody><tr><td>0</td><td>Protect you as a hunter.</td><td>Your rank.</td></tr><tr><td>1</td><td>Withdraw protection without hostility just for that eye.</td><td>One rank lower.</td></tr><tr><td>2</td><td>Treat you as an enemy, including the King.</td><td>Two ranks lower. Your own levy stays loyal.</td></tr></tbody></table></div><h2 id="betrayal">Third eye: Betrayal</h2><p>With two powers active, hold Use on another eye for five seconds. It can be any species, including one you already used. Completing the hold consumes it, awards Betrayal, and immediately turns you into that eye’s stage-2 full kaiju.</p><p>You lose hunter rank, borrowed-eye powers and summoned troops. You then use the new species’ abilities and normal kaiju progression. Releasing before the five seconds finishes cancels the attempt.</p><h2>Remove a borrowed power</h2><p>Hold the matching eye and Sneak + Use. The held eye is not consumed, but the previously consumed power is removed without refund. You can do this away from a King.</p><h2>Effects</h2><div class="table-wrap"><table><thead><tr><th scope="col">Effect</th><th scope="col">What to expect</th></tr></thead><tbody><tr><td>Abyssal radiation</td><td>Damages and weakens exposed creatures. Eye attacks apply it for six seconds; radiation sources can refresh exposure.</td></tr><tr><td>Gila Burn</td><td>A 20-second burn dealing twice normal burning damage before protections. Water or rain can extinguish it.</td></tr><tr><td>Gila venom</td><td>Bite poison that can affect other gilas and Gila-eye hunters. It has its own status icon.</td></tr><tr><td>Chilled</td><td>Stacks up to five times for up to 50% movement reduction. Stacks thaw gradually without more exposure.</td></tr><tr><td>Sunscorched</td><td>A mark used by Solar bites and eye attacks. Solar bolts and Solar-eye follow-up hits can consume it for bonus damage.</td></tr></tbody></table></div><p>Scale armor and hunter rank do not grant radiation immunity. Ocean beam resistance is not beam immunity. Borrowed eyes do not grant the species’ full ranged attack.</p><footer><span>Reptilian Warfare 3.7.1 · by <a href="https://github.com/scornsaber">scornsaber</a></span><span>Values shown use default settings.</span></footer></main></div></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="scornsaber"><meta name="description" content="Eyes give hunters smaller versions of kaiju attacks. Some also grant movement, defenses, or effects on your own attacks.">
+<meta name="theme-color" content="#14252e"><title>Eyes and borrowed powers · Reptilian Warfare</title>
+<link rel="icon" href="assets/blue_reptilian_eye.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/wiki.js" defer></script>
+<link rel="canonical" href="https://scornsaber.github.io/reptilian-warfare-wiki/eyes.html"></head><body>
+<a class="skip" href="#main">Skip to guide</a>
+
+<header class="topbar"><a class="brand" href="index.html">Reptilian Warfare<span>Player wiki · by scornsaber</span></a><span class="version">4.0.0</span><button id="menu-toggle" aria-controls="sidebar" aria-expanded="false" hidden>Menu</button></header>
+
+<div class="layout">
+<aside id="sidebar"><label for="wiki-search">Find a guide</label><input id="wiki-search" type="search" placeholder="Species, eyes, travel…" autocomplete="off">
+<div id="search-results" hidden></div>
+<p id="search-status" class="sr-only" aria-live="polite"></p>
+<nav aria-label="Wiki sections"><a href="index.html">Overview</a>
+<details>
+<summary>Kaiju</summary><a href="kaiju.html">All species</a><a href="kaiju-start.html">Getting started</a><a href="growth.html">Growth stages</a><a href="combat.html">Combat</a><a href="movement.html">Movement and flight</a><a href="energy.html">Energy and radiation</a><a href="settlements.html">Settlements</a>
+<details class="species-nav">
+<summary>Species</summary><a href="ocean.html">Ocean Beast</a><a href="gila.html">Gila</a><a href="mountain.html">Mountain Serpent</a><a href="frostback.html">Frostback</a><a href="solar.html">Solar Worm</a><a href="mossback.html">Mossback</a><a href="stormwing.html">Stormwing</a><a href="void-titan.html">Void Titan</a><a href="prismhide.html">Prismhide</a><a href="mirecrest.html">Mirecrest</a><a href="riftback.html">Riftback</a><a href="dreadfrill.html">Dreadfrill</a><a href="magmabreaker.html">Magmabreaker</a><a href="ashen-tyrant.html">Ashen Tyrant</a><a href="gravemaw.html">Gravemaw</a></details></details>
+<details open>
+<summary>Hunters</summary><a href="hunters.html">Overview</a><a href="hunter-ranks.html">Joining and ranks</a><a href="hunter-armor.html">Armor and movement</a><a href="equipment.html">Equipment</a><a href="eyes.html" aria-current="page">Eyes and powers</a><a href="hunter-villages.html">Villages and defenders</a><a href="capture.html">Capturing settlements</a><a href="renegades.html">Renegades</a></details>
+<details>
+<summary>Primordial Spires</summary><a href="dimension.html">Overview</a><a href="travel.html">Travel</a><a href="surface.html">The surface</a><a href="underground.html">The underground</a><a href="castles.html">Castles and banners</a><a href="dimension-radiation.html">Radiation deposits</a></details>
+<details>
+<summary>Reference</summary><a href="getting-started.html">Installation and first steps</a><a href="controls.html">Controls</a><a href="configuration.html">Server settings</a><a href="faq.html">Common questions</a><a href="changelog.html">What changed in 4.0.0</a></details></nav>
+<div class="sidebar-foot">Minecraft 26.3 · NeoForge<br><a href="https://github.com/scornsaber/reptilian-warfare-wiki">Wiki on GitHub</a></div></aside>
+
+<main id="main">
+<div class="page-category">Hunters</div>
+<h1>Eyes and borrowed powers</h1>
+<p class="intro">Eyes give hunters smaller versions of kaiju attacks. Some also grant movement, defenses, or effects on your own attacks.</p>
+<nav class="contents" aria-label="On this page"><span>On this page</span><a href="#using-eyes">Using eyes</a><a href="#what-each-eye-gives">What each eye gives</a><a href="#borrowed-movement-and-shell">Borrowed movement and shell</a><a href="#how-hunters-react">How hunters react</a><a href="#the-third-eye">The third eye</a></nav>
+<article>
+<h2 id="using-eyes">Using eyes</h2>
+<p>Use an eye to activate it. You can hold two different species' powers. Open H to remove an active eye. Removing it destroys the borrowed eye and frees that slot.</p>
+<p>Primary and Secondary use your two available eye attacks. Each has its own recharge. Check the ability bars for the current assignment. Borrowed attacks are weaker. Most preserve terrain. The Ocean eye has a small terrain blast that cannot break the mod's custom blocks.</p>
+<h2 id="what-each-eye-gives">What each eye gives</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Species table">
+<table>
+<thead>
+<tr><th scope="col">Species</th><th scope="col">Borrowed power</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="ocean.html">Ocean Beast</a></th><td>A smaller beam and impact blast, immunity to abyssal radiation, and 65% resistance to Ocean beam damage. Your attacks can apply abyssal radiation.</td></tr>
+<tr><th scope="row"><a href="gila.html">Gila</a></th><td>A weaker fire channel, protection from ordinary fire, lava, and Gila fire. Melee and ranged attacks apply the stronger Gila burn.</td></tr>
+<tr><th scope="row"><a href="mountain.html">Mountain Serpent</a></th><td>Powered ascent and gliding, plus a shorter laser channel.</td></tr>
+<tr><th scope="row"><a href="frostback.html">Frostback</a></th><td>A smaller frost breath and protection from freezing and the Chilled effect.</td></tr>
+<tr><th scope="row"><a href="solar.html">Solar Worm</a></th><td>A smaller Sun Bolt and immunity to Sunscorched.</td></tr>
+<tr><th scope="row"><a href="mossback.html">Mossback</a></th><td>A smaller mortar and shell guard. Hold right-click with empty hands for the borrowed shell, which reduces incoming damage by 50%.</td></tr>
+<tr><th scope="row"><a href="stormwing.html">Stormwing</a></th><td>A smaller lightning dash. This eye grants the dash without powered flight.</td></tr>
+<tr><th scope="row"><a href="void-titan.html">Void Titan</a></th><td>A short teleport with a smaller damaging gravity burst.</td></tr>
+<tr><th scope="row"><a href="prismhide.html">Prismhide</a></th><td>A smaller crystal eruption. Camouflage belongs to the full kaiju form.</td></tr>
+<tr><th scope="row"><a href="mirecrest.html">Mirecrest</a></th><td>A smaller Razorwake.</td></tr>
+<tr><th scope="row"><a href="riftback.html">Riftback</a></th><td>A smaller charge that preserves terrain.</td></tr>
+<tr><th scope="row"><a href="dreadfrill.html">Dreadfrill</a></th><td>A smaller sonic cone.</td></tr>
+<tr><th scope="row"><a href="magmabreaker.html">Magmabreaker</a></th><td>A smaller molten-rock volley.</td></tr>
+<tr><th scope="row"><a href="ashen-tyrant.html">Ashen Tyrant</a></th><td>Flight, a smaller furnace breath, and ordinary fire and lava immunity.</td></tr>
+<tr><th scope="row"><a href="gravemaw.html">Gravemaw</a></th><td>A shorter, weaker Grave Dive that preserves terrain.</td></tr></tbody></table></div>
+<h2 id="borrowed-movement-and-shell">Borrowed movement and shell</h2>
+<p>Mountain Serpent and Ashen Tyrant eyes let you hold Jump to ascend and release it to glide. Hunters do not use the kaiju wing toggle. The Mossback eye lets you hold right-click with empty hands for shell guard. Its mortar still uses an attack key.</p>
+<h2 id="how-hunters-react">How hunters react</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Active eyes table">
+<table>
+<thead>
+<tr><th scope="col">Active eyes</th><th scope="col">Effect</th></tr></thead>
+<tbody>
+<tr><th scope="row">0</th><td>Garrisons protect you normally.</td></tr>
+<tr><th scope="row">1</th><td>You lose garrison protection. Your effective troop rank falls by one.</td></tr>
+<tr><th scope="row">2</th><td>Hunter garrisons become hostile. Your effective troop rank falls by two.</td></tr></tbody></table></div>
+<h2 id="the-third-eye">The third eye</h2>
+<p>With two powers active, hold Use on a third eye for five seconds to betray the hunters. You become a stage-2 full kaiju of that final eye's species and earn Betrayal. The final eye can duplicate one you already used. Hunter rank, borrowed powers, and bound armor are lost.</p></article>
+<footer>Reptilian Warfare 4.0.0 · <a href="https://github.com/scornsaber">scornsaber</a><br>Default settings · Updated November 2026</footer></main></div></body></html>
