@@ -109,3 +109,12 @@ footer { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 52px;
  .card, .species-card, tr { break-inside: avoid; }
  .table-wrap { overflow: visible; }
 }
+
+/* Keep the hidden evolution optional even when reading the guide on a phone. */
+.spoiler { border: 1px solid var(--line); border-radius: 8px; padding: 8px 18px; background: white; }
+.spoiler summary { color: var(--blue); font-size: 1rem; padding: 10px 0; }
+.heart { width: 96px; height: 96px; image-rendering: pixelated; background: url("primordial_heart.png") 0 0 / 100% auto no-repeat; }
+@media (prefers-reduced-motion: no-preference) {
+  .heart { animation: heartbeat 3s steps(60) infinite; }
+}
+@keyframes heartbeat { to { background-position: 0 -5760px; } }

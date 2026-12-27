@@ -6,7 +6,7 @@
 <link rel="canonical" href="https://scornsaber.github.io/reptilian-warfare-wiki/combat.html"></head><body>
 <a class="skip" href="#main">Skip to guide</a>
 
-<header class="topbar"><a class="brand" href="index.html">Reptilian Warfare<span>Player wiki · by scornsaber</span></a><span class="version">4.0.0</span><button id="menu-toggle" aria-controls="sidebar" aria-expanded="false" hidden>Menu</button></header>
+<header class="topbar"><a class="brand" href="index.html">Reptilian Warfare<span>Player wiki · by scornsaber</span></a><span class="version">4.5.3</span><button id="menu-toggle" aria-controls="sidebar" aria-expanded="false" hidden>Menu</button></header>
 
 <div class="layout">
 <aside id="sidebar"><label for="wiki-search">Find a guide</label><input id="wiki-search" type="search" placeholder="Species, eyes, travel…" autocomplete="off">
@@ -14,22 +14,22 @@
 <p id="search-status" class="sr-only" aria-live="polite"></p>
 <nav aria-label="Wiki sections"><a href="index.html">Overview</a>
 <details open>
-<summary>Kaiju</summary><a href="kaiju.html">All species</a><a href="kaiju-start.html">Getting started</a><a href="growth.html">Growth stages</a><a href="combat.html" aria-current="page">Combat</a><a href="movement.html">Movement and flight</a><a href="energy.html">Energy and radiation</a><a href="settlements.html">Settlements</a>
+<summary>Kaiju</summary><a href="kaiju.html">All species</a><a href="kaiju-start.html">Getting started</a><a href="growth.html">Growth stages</a><a href="transformation.html">Transformation and Devastation</a><a href="combat.html" aria-current="page">Combat</a><a href="movement.html">Movement and flight</a><a href="energy.html">Energy and radiation</a><a href="settlements.html">Settlements</a><a href="trophies.html">Skeletons and skulls</a><a href="kotm.html">King of the Monsters</a>
 <details class="species-nav">
 <summary>Species</summary><a href="ocean.html">Ocean Beast</a><a href="gila.html">Gila</a><a href="mountain.html">Mountain Serpent</a><a href="frostback.html">Frostback</a><a href="solar.html">Solar Worm</a><a href="mossback.html">Mossback</a><a href="stormwing.html">Stormwing</a><a href="void-titan.html">Void Titan</a><a href="prismhide.html">Prismhide</a><a href="mirecrest.html">Mirecrest</a><a href="riftback.html">Riftback</a><a href="dreadfrill.html">Dreadfrill</a><a href="magmabreaker.html">Magmabreaker</a><a href="ashen-tyrant.html">Ashen Tyrant</a><a href="gravemaw.html">Gravemaw</a></details></details>
 <details>
-<summary>Hunters</summary><a href="hunters.html">Overview</a><a href="hunter-ranks.html">Joining and ranks</a><a href="hunter-armor.html">Armor and movement</a><a href="equipment.html">Equipment</a><a href="eyes.html">Eyes and powers</a><a href="hunter-villages.html">Villages and defenders</a><a href="capture.html">Capturing settlements</a><a href="renegades.html">Renegades</a></details>
+<summary>Hunters</summary><a href="hunters.html">Overview</a><a href="hunter-ranks.html">Joining and ranks</a><a href="hunter-armor.html">Armor and movement</a><a href="equipment.html">Equipment</a><a href="eyes.html">Eyes and powers</a><a href="civilian-villages.html">Civilian villages and cities</a><a href="hunter-villages.html">Villages and defenders</a><a href="capture.html">Capturing settlements</a><a href="reconstruction.html">Builders and reconstruction</a><a href="renegades.html">Renegades</a><a href="ascended-hunter.html">Ascended Hunter</a></details>
 <details>
-<summary>Primordial Spires</summary><a href="dimension.html">Overview</a><a href="travel.html">Travel</a><a href="surface.html">The surface</a><a href="underground.html">The underground</a><a href="castles.html">Castles and banners</a><a href="dimension-radiation.html">Radiation deposits</a></details>
+<summary>Primordial Spires</summary><a href="dimension.html">Overview</a><a href="travel.html">Travel</a><a href="breakthroughs.html">Wild breakthroughs</a><a href="surface.html">The surface</a><a href="underground.html">The underground</a><a href="wildlife.html">Spire wildlife</a><a href="castles.html">Castles and banners</a><a href="fortresses.html">Underground fortresses</a><a href="dimension-radiation.html">Radiation deposits</a></details>
 <details>
-<summary>Reference</summary><a href="getting-started.html">Installation and first steps</a><a href="controls.html">Controls</a><a href="configuration.html">Server settings</a><a href="faq.html">Common questions</a><a href="changelog.html">What changed in 4.0.0</a></details></nav>
+<summary>Reference</summary><a href="getting-started.html">Installation and first steps</a><a href="controls.html">Controls</a><a href="configuration.html">Server settings</a><a href="faq.html">Common questions</a></details></nav>
 <div class="sidebar-foot">Minecraft 26.3 · NeoForge<br><a href="https://github.com/scornsaber/reptilian-warfare-wiki">Wiki on GitHub</a></div></aside>
 
 <main id="main">
 <div class="page-category">Kaiju</div>
 <h1>Kaiju combat</h1>
 <p class="intro">Use movement, blocking, and the time between enemy attacks. Different species win fights in different ways.</p>
-<nav class="contents" aria-label="On this page"><span>On this page</span><a href="#melee-and-terrain">Melee and terrain</a><a href="#blocking">Blocking</a><a href="#healing">Healing</a><a href="#damage-and-immunity">Damage and immunity</a><a href="#stomping-and-plowing">Stomping and plowing</a></nav>
+<nav class="contents" aria-label="On this page"><span>On this page</span><a href="#melee-and-terrain">Melee and terrain</a><a href="#blocking">Blocking</a><a href="#healing">Healing</a><a href="#damage-and-immunity">Damage and immunity</a><a href="#stomping-and-plowing">Stomping and plowing</a><a href="#fighting-a-group">Fighting a group</a></nav>
 <article>
 <h2 id="melee-and-terrain">Melee and terrain</h2>
 <p>Left-click for melee. Most species bite or swing. Frostback rears up and strikes with its front legs. Gravemaw holds enemies in its grinding mouth. Each attack has its own timing and recovery.</p>
@@ -41,8 +41,11 @@
 <h2 id="healing">Healing</h2>
 <p>Full-form players share the same regeneration curve at matching stages. Taking health damage pauses regeneration for five seconds. NPC kaiju do not gain passive player regeneration. Mossback can recover slowly while shelled.</p>
 <h2 id="damage-and-immunity">Damage and immunity</h2>
-<p>All kaiju resist ordinary fire and lava. Gila fire is a separate threat. Gilas resist their own fire, but their venom can affect each other. Other elemental protections depend on the species.</p>
+<p>All kaiju are immune to ordinary fire and lava. Gila fire is a separate threat. Gilas resist their own fire, but their venom can affect each other. Other elemental protections depend on the species.</p>
 <p>Full kaiju have damage reduction in addition to armor. The numbers on species pages describe base stats, so the damage a target actually loses depends on its defenses, blocking, and the attack type.</p>
 <h2 id="stomping-and-plowing">Stomping and plowing</h2>
-<p>Walking stomps can hurt nearby enemies. Standing still does not trigger them. Same-species half-kaiju are protected from the stomp. From stage 4, plow clears obstacles as you push forward, including trees. Larger bodies clear a wider path. Sneaking pauses plow.</p></article>
-<footer>Reptilian Warfare 4.0.0 · <a href="https://github.com/scornsaber">scornsaber</a><br>Default settings · Updated November 2026</footer></main></div></body></html>
+<p>Walking stomps can hurt nearby enemies. Standing still does not trigger them. Same-species half-kaiju are protected from the stomp. From stage 4, sprint to plow through trees and other obstacles. Walk normally to climb out of a hole without tearing down the edge. Larger bodies clear a wider path. Sneaking pauses plow.</p>
+<h2 id="fighting-a-group">Fighting a group</h2>
+<p>Line enemies up in front of you. As you grow, a single melee attack can catch several of them. Aim down to bite or swing at blocks near your feet when you need to climb out of a crater.</p>
+<p>Your <a href="transformation.html">transformation</a> also damages enemies. Check who’s close before you hold G.</p></article>
+<footer>Reptilian Warfare 4.5.3 · <a href="https://github.com/scornsaber">scornsaber</a><br>Default settings</footer></main></div></body></html>
