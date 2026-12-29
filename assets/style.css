@@ -54,8 +54,6 @@ p, ul, ol { max-width: 790px; }
 p { margin: 12px 0 18px; }
 ul, ol { padding-left: 24px; }
 li { margin: 9px 0; padding-left: 3px; }
-.hero { margin: 24px 0 30px; }
-.hero img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,220px),1fr)); gap: 16px; margin: 24px 0; }
 .card { display: flex; flex-direction: column; padding: 22px; color: var(--ink); border: 1px solid var(--line); border-radius: 7px; text-decoration: none; background: white; }
 .card:hover { border-color: #709bad; background: #edf6fa; color: var(--ink); }
